@@ -183,7 +183,7 @@ def readme(years, projects):
         alt = f"{p['name']}: {p['desc']}" + (f", {p['lang']}" if p["lang"] else "") + (", planned" if p["date"] == "planned" else "")
         out.append(f'<a href="https://github.com/{USER}/{p["name"]}">{img.format(p["name"], esc(alt))}</a>')
     out.append(f'<a href="mailto:{MAIL}">{img.format("contact", f"5 Hosted inference: {MAIL}")}</a>')
-    return "\n".join(out) + "\n"
+    return "<p>\n" + "\n".join(out) + "\n</p>\n"
 
 
 def render(projects, now):
