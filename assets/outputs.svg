@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 64" width="880" height="64" role="img" aria-label="4 Sample outputs">
+<style>.m{font-family:'JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace}.s{font-family:Charter,'Bitstream Charter','Sitka Text',Cambria,Georgia,serif}</style>
+<rect width="880" height="64" fill="#17181a"/>
+<text class="s" x="32" y="40" font-size="17" font-weight="700" fill="#dfddd8"><tspan fill="#86837d">4</tspan>  Sample outputs</text>
+<text class="s" x="848" y="40" font-size="13" font-style="italic" fill="#86837d" text-anchor="end">lines, last push</text>
+<line x1="32" y1="58" x2="848" y2="58" stroke="#dfddd8" stroke-width="1.5"/>
+</svg>

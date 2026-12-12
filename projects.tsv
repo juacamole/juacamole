@@ -1,0 +1,5 @@
+allam	llama-server daemon: batches, KV, buffers	C++20
+hedge	how sure the model was, token by token
+tlm	a GPT from scratch, standard library only
+studies	reproducible measurements on my hardware	C++, Nix	planned
+quire	markdown to HTML, markup left visible
