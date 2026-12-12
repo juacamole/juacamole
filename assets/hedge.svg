@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 50" width="880" height="50" role="img" aria-label="hedge">
+<style>.m{font-family:'JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace}.s{font-family:Charter,'Bitstream Charter','Sitka Text',Cambria,Georgia,serif}</style>
+<rect width="880" height="50" fill="#17181a"/>
+<text class="m" x="32" y="30" font-size="15" font-weight="700" fill="#dfddd8" text-decoration="underline">hedge</text>
+<text class="s" x="132" y="30" font-size="15" fill="#aeaba5">how sure the model was, token by token</text>
+<text class="m" x="590" y="30" font-size="12" fill="#86837d">Python</text>
+<text class="m" x="740" y="30" font-size="12" fill="#dfddd8" text-anchor="end">565</text>
+<text class="m" x="848" y="30" font-size="12" fill="#aeaba5" text-anchor="end">2026-11-22</text>
+<line x1="32" y1="49" x2="848" y2="49" stroke="#323234"/>
+</svg>

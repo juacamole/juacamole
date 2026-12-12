@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 456" width="880" height="456" role="img" aria-label="Model card for juacamole-7y: details, evaluation, limitations and citation">
+<style>.m{font-family:'JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace}.s{font-family:Charter,'Bitstream Charter','Sitka Text',Cambria,Georgia,serif}</style>
+<rect width="880" height="456" fill="#17181a"/>
+<text class="m" x="32" y="74" font-size="44" font-weight="700" fill="#dfddd8" textLength="246" lengthAdjust="spacingAndGlyphs">juacamole-</text>
+<rect x="280" y="36" width="64" height="48" fill="#8ea2b8"/>
+<text class="m" x="286" y="74" font-size="44" font-weight="700" fill="#17181a" textLength="52" lengthAdjust="spacingAndGlyphs">7y</text>
+<text class="s" x="848" y="74" font-size="14" font-style="italic" fill="#86837d" text-anchor="end">model card, December 2026</text>
+<text class="s" x="32" y="112" font-size="16" fill="#aeaba5">local inference, quantization, from-scratch C++, Vulkan on Apple Silicon</text>
+<line x1="32" y1="134" x2="848" y2="134" stroke="#dfddd8" stroke-width="1.5"/>
+<text class="s" x="32" y="172" font-size="17" font-weight="700" fill="#dfddd8"><tspan fill="#86837d">1</tspan>  Model details</text>
+<text class="m" x="32" y="204" font-size="12" fill="#86837d">architecture</text>
+<text class="s" x="132" y="204" font-size="15" fill="#dfddd8">human, one instance</text>
+<text class="m" x="32" y="230" font-size="12" fill="#86837d">base</text>
+<text class="s" x="132" y="230" font-size="15" fill="#dfddd8">C++, C, Python</text>
+<text class="m" x="32" y="256" font-size="12" fill="#86837d">tuned on</text>
+<text class="s" x="132" y="256" font-size="15" fill="#dfddd8">llama.cpp, Nix, Asahi</text>
+<text class="m" x="32" y="282" font-size="12" fill="#86837d">context</text>
+<text class="s" x="132" y="282" font-size="15" fill="#dfddd8">7 years of coding</text>
+<line x1="340" y1="152" x2="340" y2="294" stroke="#323234"/>
+<text class="s" x="372" y="172" font-size="17" font-weight="700" fill="#dfddd8"><tspan fill="#86837d">2</tspan>  Evaluation</text>
+<text class="m" x="372" y="204" font-size="13" fill="#aeaba5">C++, lines written</text>
+<line x1="520" y1="201" x2="801" y2="201" stroke="#86837d" stroke-dasharray="1 4" stroke-linecap="round"/>
+<text class="m" x="848" y="204" font-size="13" fill="#dfddd8" text-anchor="end">2,446</text>
+<text class="m" x="372" y="230" font-size="13" fill="#aeaba5">Python, lines written</text>
+<line x1="544" y1="227" x2="817" y2="227" stroke="#86837d" stroke-dasharray="1 4" stroke-linecap="round"/>
+<text class="m" x="848" y="230" font-size="13" fill="#dfddd8" text-anchor="end">565</text>
+<text class="m" x="372" y="256" font-size="13" fill="#aeaba5">tlm dependencies</text>
+<line x1="505" y1="253" x2="832" y2="253" stroke="#86837d" stroke-dasharray="1 4" stroke-linecap="round"/>
+<text class="m" x="848" y="256" font-size="13" fill="#dfddd8" text-anchor="end">0</text>
+<text class="m" x="372" y="282" font-size="13" fill="#aeaba5">hedge metrics per token</text>
+<line x1="559" y1="279" x2="832" y2="279" stroke="#86837d" stroke-dasharray="1 4" stroke-linecap="round"/>
+<text class="m" x="848" y="282" font-size="13" fill="#dfddd8" text-anchor="end">7</text>
+<line x1="32" y1="314" x2="848" y2="314" stroke="#323234"/>
+<text class="s" x="32" y="350" font-size="17" font-weight="700" fill="#dfddd8"><tspan fill="#86837d">3</tspan>  Limitations</text>
+<text class="s" x="372" y="350" font-size="15" fill="#dfddd8">Out of scope: frontend. Evaluated on one M1 Max, Vulkan only.</text>
+<line x1="32" y1="376" x2="848" y2="376" stroke="#323234"/>
+<text class="s" x="32" y="408" font-size="14" font-style="italic" fill="#86837d">Cite as</text>
+<text class="m" x="132" y="408" font-size="12" fill="#aeaba5">@misc{juacamole2026, title={juacamole-7y},</text>
+<text class="m" x="132" y="428" font-size="12" fill="#aeaba5">  note={local inference, measured on my own hardware}}</text>
+</svg>
